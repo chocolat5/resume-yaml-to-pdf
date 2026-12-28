@@ -22,7 +22,7 @@ Notes:
 
 ## Getting Started
 
-Requirements: Node.js `^20.19.0` or `>=22.12.0`
+Requirements: Node.js `^20.19.0` or `>=22.12.0`, pnpm 10
 
 ```bash
 # clone the repository
@@ -30,10 +30,10 @@ git clone https://github.com/chocolat5/resume-yaml-to-pdf.git
 cd resume-yaml-to-pdf
 
 # install dependencies
-npm install
+pnpm install
 
 # run locally
-npm run dev
+pnpm dev
 ```
 
 Open http://localhost:5173/
@@ -46,10 +46,10 @@ Other commands:
 
 ```bash
 # build for production
-npm run build
+pnpm build
 
 # lint and format check
-npm run check
+pnpm check
 ```
 
 ## Roadmap
