@@ -63,7 +63,7 @@ pnpm check
 
 - [ ] Show the error position inside the editor ([#9](https://github.com/chocolat5/resume-yaml-to-pdf/issues/9))
 - [ ] Show more than one syntax error at a time ([#10](https://github.com/chocolat5/resume-yaml-to-pdf/issues/10))
-- [ ] Improve the color contrast of error messages ([#12](https://github.com/chocolat5/resume-yaml-to-pdf/issues/12))
+- [x] Improve the color contrast of error messages ([#12](https://github.com/chocolat5/resume-yaml-to-pdf/issues/12))
 
 ### low
 
